@@ -1,0 +1,2 @@
+# Frontend tooling via Python wheel when Node.js is not installed globally
+nodejs-wheel>=24.0.0

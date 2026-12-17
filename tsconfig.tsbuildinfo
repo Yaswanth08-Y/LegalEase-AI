@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/api/client.ts","./src/components/asktab.tsx","./src/components/clausestab.tsx","./src/components/documentreader.tsx","./src/components/documentsidebar.tsx","./src/components/headerbar.tsx","./src/components/infomodal.tsx","./src/components/reporttab.tsx","./src/components/reviewtab.tsx","./src/types/api.ts"],"version":"5.9.3"}
